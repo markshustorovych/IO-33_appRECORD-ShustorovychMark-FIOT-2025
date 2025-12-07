@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Звіти - Шусторович Марк ІО-33</title>
+    <style>
+        body {
+            font-family: 'Times New Roman', Times, serif;
+            background-color: #f4f4f4;
+            margin: 0;
+            padding: 20px;
+            min-width: 1000px;
+        }
+
+        .main-wrapper {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: #fff;
+            padding: 20px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px solid #333;
+            padding-bottom: 20px;
+            margin-bottom: 20px;
+        }
+
+        .header-info {
+            text-align: center;
+            flex: 1;
+        }
+
+        .student-photo {
+            width: 100px;
+            height: 120px;
+            border: 1px solid #ccc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #eee;
+            margin-left: 20px;
+            overflow: hidden;
+        }
+
+        .student-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .labs-nav {
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+            flex-wrap: wrap;
+            margin-bottom: 30px;
+        }
+
+        .lab-btn {
+            padding: 10px 15px;
+            border: 1px solid #333;
+            border-radius: 10px;
+            text-decoration: none;
+            color: #000;
+            font-size: 14px;
+            background: #fff;
+            text-align: center;
+        }
+
+        .lab-btn.active {
+            background-color: #ffff00;
+            font-weight: bold;
+        }
+
+        .content-container {
+            display: flex;
+            border: 1px solid #999;
+            min-height: 800px;
+        }
+
+        .sidebar {
+            width: 280px;
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-right: 1px solid #999;
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .sidebar-btn {
+            display: block;
+            border: 1px solid #333;
+            border-radius: 50px;
+            padding: 10px;
+            text-align: center;
+            text-decoration: none;
+            color: #000;
+            background: #fff;
+            font-size: 12px;
+            transition: background 0.2s;
+        }
+
+        .sidebar-btn:hover {
+            background-color: #e0e0e0;
+        }
+
+        .content {
+            flex: 1;
+            padding: 30px;
+            overflow-y: auto;
+        }
+
+        h2 {
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 5px;
+            color: #2c3e50;
+            margin-top: 40px;
+        }
+
+        h2:first-child {
+            margin-top: 0;
+        }
+
+        p, li {
+            font-size: 16px;
+            line-height: 1.5;
+            text-align: justify;
+        }
+
+        .screenshot {
+            max-width: 100%;
+            border: 1px solid #ddd;
+            margin: 15px 0;
+            display: block;
+        }
+
+        .link-box {
+            background: #eef;
+            padding: 15px;
+            border-left: 5px solid #007bff;
+            margin: 15px 0;
+        }
+        
+        .link-box p {
+            margin: 0 0 10px 0;
+        }
+
+        .link-box a {
+            display: block;
+            margin: 5px 0;
+            color: #0056b3;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        
+        .link-box a:hover {
+            text-decoration: underline;
+        }
+
+        pre {
+            background-color: #f0f0f0;
+            border: 1px solid #ccc;
+            padding: 15px;
+            font-family: monospace;
+            white-space: pre-wrap;
+            font-size: 14px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="main-wrapper">
+        <header>
+            <div class="header-info">
+                <h3>ЗВІТИ З ЛАБОРАТОРНИХ РОБІТ</h3>
+                <p>З ДИСЦИПЛІНИ «WEB-ОРІЄНТОВАНІ ТЕХНОЛОГІЇ. FRONTEND РОЗРОБКИ»</p>
+                <p><strong>Виконавець:</strong> Студент групи ІО-33 Шусторович Марк</p>
+            </div>
+            <div class="student-photo">
+                <img src="img/me.jpg" alt="Фото студента">
+            </div>
+        </header>
+
+        <div class="labs-nav">
+            <a href="#" class="lab-btn active">Лабораторна<br>робота №1</a>
+            <a href="#" class="lab-btn">Лабораторна<br>робота №2</a>
+            <a href="#" class="lab-btn">Лабораторна<br>робота №3</a>
+            <a href="#" class="lab-btn">Лабораторна<br>робота №4</a>
+            <a href="#" class="lab-btn">Лабораторна<br>робота №5</a>
+            <a href="#" class="lab-btn">Лабораторна<br>робота №6</a>
+            <a href="#" class="lab-btn">Лабораторна<br>робота №7</a>
+            <a href="#" class="lab-btn">Лабораторна<br>робота №8</a>
+            <a href="#" class="lab-btn">Лабораторна<br>робота №9</a>
+        </div>
+
+        <div class="content-container">
+            
+            <div class="sidebar">
+                <a href="#topic" class="sidebar-btn">Тема, Мета, Посилання</a>
+                <a href="#description" class="sidebar-btn">Опис предметного середовища</a>
+                <a href="#structure" class="sidebar-btn">Структура документа (HTML)</a>
+                <a href="#table" class="sidebar-btn">HTML-код ТАБЛИЦІ</a>
+                <a href="#form" class="sidebar-btn">HTML-код ФОРМИ</a>
+                <a href="#image" class="sidebar-btn">HTML-код ЗОБРАЖЕННЯ</a>
+                <a href="#list" class="sidebar-btn">HTML-код СПИСКІВ</a>
+                <a href="#result" class="sidebar-btn">ВИСНОВКИ</a>
+            </div>
+
+            <div class="content">
+
+                <section id="topic">
+                    <h2>Тема, Мета, Місце розташування лаби №1</h2>
+                    <p><strong>Тема:</strong> СТРУКТУРА HTML-ДОКУМЕНТА. ВИБІР ПРЕДМЕТНОЇ ГАЛУЗІ. РОБОТА З GIT ТА GITHUB.</p>
+                    <p><strong>Мета:</strong> Отримати практичні навички роботи з системою контролю версій Git, хостингом GitHub, створити репозиторії, налаштувати GitHub Pages. Вивчити основні теги HTML для створення структури сторінки.</p>
+                    
+                    <div class="link-box">
+                        <p><strong>1. WEB-застосунок (Проект RECEP.IO):</strong></p>
+                        <a href="https://github.com/markshustorovych/IO-33_appWEB-ShustorovychMark-FIOT-2025" target="_blank">🔗 Репозиторій (GitHub Code)</a>
+                        <a href="https://markshustorovych.github.io/IO-33_appWEB-ShustorovychMark-FIOT-2025/" target="_blank">🌍 Жива сторінка (GitHub Pages)</a>
+                    </div>
+
+                    <div class="link-box">
+                        <p><strong>2. Звітний документ (Цей сайт):</strong></p>
+                        <a href="https://github.com/markshustorovych/IO-33_appRECORD-ShustorovychMark-FIOT-2025" target="_blank">🔗 Репозиторій (GitHub Code)</a>
+                        <a href="https://markshustorovych.github.io/IO-33_appRECORD-ShustorovychMark-FIOT-2025/" target="_blank">🌍 Жива сторінка (GitHub Pages)</a>
+                    </div>
+
+                    <div class="link-box">
+                        <p><strong>3. Самостійна робота:</strong></p>
+                        <a href="https://github.com/markshustorovych/IO-33_INDEPENDENT-ShustorovychMark-FIOT-2025" target="_blank">🔗 Репозиторій (GitHub Code)</a>
+                        <a href="https://markshustorovych.github.io/IO-33_INDEPENDENT-ShustorovychMark-FIOT-2025/" target="_blank">🌍 Жива сторінка (GitHub Pages)</a>
+                    </div>
+                </section>
+
+                <section id="description">
+                    <h2>Опис предметного середовища</h2>
+                    <p>Для виконання лабораторної роботи було обрано тему кулінарного веб-сервісу <strong>"RECEP.IO"</strong>. Це сайт, який надає користувачам доступ до бази рецептів (в даному випадку піци), дозволяє порівнювати умови користування сервісом та підписуватись на розсилку новин.</p>
+                </section>
+
+                <section id="structure">
+                    <h2>Структура документа</h2>
+                    <p>Структура сторінки побудована на семантичних тегах HTML5. Використано теги header, main, footer, section для логічного поділу контенту. Стилі підключені через зовнішній файл CSS.</p>
+                    
+                    <h3>Скріншот головної сторінки:</h3>
+                    <img src="img/site_screen.png" alt="Скріншот сайту" class="screenshot">
+                </section>
+
+                <section id="table">
+                    <h2>HTML-код ТАБЛИЦІ</h2>
+                    <p>Для створення таблиці порівняння тарифів використано тег <code>&lt;table&gt;</code>. Рядки задані тегом <code>&lt;tr&gt;</code>, заголовки стовпців — <code>&lt;th&gt;</code>, дані — <code>&lt;td&gt;</code>. Таблиця має фіксовану ширину та стилізовані межі.</p>
+                    
+                    <h3>Вигляд таблиці:</h3>
+                    <img src="img/table_screen.png" alt="Таблиця" class="screenshot">
+                    
+                    <h3>Фрагмент коду:</h3>
+<pre>
+&lt;table class="comparison-table"&gt;
+    &lt;thead&gt;
+        &lt;tr&gt;
+            &lt;th&gt;Feature&lt;/th&gt;
+            &lt;th&gt;Recep.io&lt;/th&gt;
+            &lt;th&gt;Other&lt;/th&gt;
+        &lt;/tr&gt;
+    &lt;/thead&gt;
+    &lt;tbody&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Price&lt;/td&gt;
+            &lt;td&gt;Free&lt;/td&gt;
+            &lt;td&gt;$10/mo&lt;/td&gt;
+        &lt;/tr&gt;
+        &lt;tr&gt;
+            &lt;td&gt;Recipes&lt;/td&gt;
+            &lt;td&gt;10,000+&lt;/td&gt;
+            &lt;td&gt;500&lt;/td&gt;
+        &lt;/tr&gt;
+    &lt;/tbody&gt;
+&lt;/table&gt;
+</pre>
+                </section>
+
+                <section id="form">
+                    <h2>HTML-код ФОРМИ</h2>
+                    <p>Для реалізації підписки на новини використано тег <code>&lt;form&gt;</code>. Поле для введення пошти створено через <code>&lt;input type="email"&gt;</code>, кнопка відправки — через <code>&lt;button&gt;</code>. Форма розміщена у футері сайту.</p>
+                    
+                    <h3>Вигляд форми:</h3>
+                    <img src="img/form_screen.png" alt="Форма" class="screenshot">
+                    
+                    <h3>Фрагмент коду:</h3>
+<pre>
+&lt;form class="subscribe-form" action="#"&gt;
+    &lt;input type="email" placeholder="Your email address..." required&gt;
+    &lt;button type="submit" class="btn-subscribe"&gt;Subscribe&lt;/button&gt;
+&lt;/form&gt;
+</pre>
+                </section>
+
+                <section id="image">
+                    <h2>HTML-код ЗОБРАЖЕННЯ</h2>
+                    <p>Зображення на сайті вставлені за допомогою одинарного тега <code>&lt;img&gt;</code>. Використано атрибути <code>src</code> для вказівки шляху до файлу та <code>alt</code> для опису зображення. </p>
+                    
+                    <h3>Вигляд зображення:</h3>
+                    <img src="img/img_screen.png" alt="Зображення" class="screenshot">
+                    
+                    <h3>Фрагмент коду:</h3>
+<pre>
+&lt;div class="hero-image"&gt;
+    &lt;img src="img/hero-pizza.png" alt="Pizza Slice"&gt;
+&lt;/div&gt;
+</pre>
+                </section>
+
+                <section id="list">
+                    <h2>HTML-код СПИСКІВ</h2>
+                    <p>Для переліку переваг сервісу використано ненумерований список <code>&lt;ul&gt;</code>. Кожен елемент списку позначений тегом <code>&lt;li&gt;</code>. Для стилізації маркерів використано вкладені теги <code>&lt;span&gt;</code>.</p>
+                    
+                    <h3>Вигляд списків:</h3>
+                    <img src="img/list_screen.png" alt="Списки" class="screenshot">
+                    
+                    <h3>Фрагмент коду:</h3>
+<pre>
+&lt;ul class="offer-list"&gt;
+    &lt;li&gt;&lt;span&gt;1.&lt;/span&gt; Fastest recipe access&lt;/li&gt;
+    &lt;li&gt;&lt;span&gt;2.&lt;/span&gt; Best chefs secrets&lt;/li&gt;
+    &lt;li&gt;&lt;span&gt;3.&lt;/span&gt; No charge at all&lt;/li&gt;
+    &lt;li&gt;&lt;span&gt;4.&lt;/span&gt; Biggest review base&lt;/li&gt;
+&lt;/ul&gt;
+</pre>
+                </section>
+
+                <section id="result">
+                    <h2>Висновки</h2>
+                    <p>У цій лабораторній роботі я навчився створювати просту веб-сторінку з використанням HTML та CSS. Було виконано наступні завдання:</p>
+                    <ul>
+                        <li>Створено репозиторії на GitHub та налаштовано GitHub Pages.</li>
+                        <li>Розроблено структуру HTML-документа.</li>
+                        <li>Реалізовано таблиці, форми, списки та додано зображення.</li>
+                        <li>Оформлено звіт згідно з вимогами.</li>
+                    </ul>
+                </section>
+
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
