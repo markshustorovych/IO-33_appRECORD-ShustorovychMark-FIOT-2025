@@ -70,6 +70,7 @@
             font-size: 14px;
             background: #fff;
             text-align: center;
+            cursor: pointer;
         }
 
         .lab-btn.active {
@@ -172,6 +173,15 @@
             font-size: 14px;
             margin-top: 10px;
         }
+
+        .lab-block {
+            display: none;
+            width: 100%;
+        }
+
+        .lab-block.active-lab {
+            display: flex;
+        }
     </style>
 </head>
 <body>
@@ -189,33 +199,31 @@
         </header>
 
         <div class="labs-nav">
-            <a href="#" class="lab-btn active">Лабораторна<br>робота №1</a>
-            <a href="#" class="lab-btn">Лабораторна<br>робота №2</a>
-            <a href="#" class="lab-btn">Лабораторна<br>робота №3</a>
-            <a href="#" class="lab-btn">Лабораторна<br>робота №4</a>
-            <a href="#" class="lab-btn">Лабораторна<br>робота №5</a>
-            <a href="#" class="lab-btn">Лабораторна<br>робота №6</a>
-            <a href="#" class="lab-btn">Лабораторна<br>робота №7</a>
-            <a href="#" class="lab-btn">Лабораторна<br>робота №8</a>
-            <a href="#" class="lab-btn">Лабораторна<br>робота №9</a>
+            <button class="lab-btn active" onclick="switchLab(1)" id="btn-1">Лабораторна<br>робота №1</button>
+            <button class="lab-btn" onclick="switchLab(2)" id="btn-2">Лабораторна<br>робота №2</button>
+            <button class="lab-btn">Лабораторна<br>робота №3</button>
+            <button class="lab-btn">Лабораторна<br>робота №4</button>
+            <button class="lab-btn">Лабораторна<br>робота №5</button>
+            <button class="lab-btn">Лабораторна<br>робота №6</button>
+            <button class="lab-btn">Лабораторна<br>робота №7</button>
+            <button class="lab-btn">Лабораторна<br>робота №8</button>
+            <button class="lab-btn">Лабораторна<br>робота №9</button>
         </div>
 
-        <div class="content-container">
-            
+        <div id="lab-1" class="content-container lab-block active-lab">
             <div class="sidebar">
-                <a href="#topic" class="sidebar-btn">Тема, Мета, Посилання</a>
-                <a href="#description" class="sidebar-btn">Опис предметного середовища</a>
-                <a href="#structure" class="sidebar-btn">Структура документа (HTML)</a>
-                <a href="#table" class="sidebar-btn">HTML-код ТАБЛИЦІ</a>
-                <a href="#form" class="sidebar-btn">HTML-код ФОРМИ</a>
-                <a href="#image" class="sidebar-btn">HTML-код ЗОБРАЖЕННЯ</a>
-                <a href="#list" class="sidebar-btn">HTML-код СПИСКІВ</a>
-                <a href="#result" class="sidebar-btn">ВИСНОВКИ</a>
+                <a href="#l1-topic" class="sidebar-btn">Тема, Мета, Посилання</a>
+                <a href="#l1-description" class="sidebar-btn">Опис предметного середовища</a>
+                <a href="#l1-structure" class="sidebar-btn">Структура документа</a>
+                <a href="#l1-table" class="sidebar-btn">HTML-код ТАБЛИЦІ</a>
+                <a href="#l1-form" class="sidebar-btn">HTML-код ФОРМИ</a>
+                <a href="#l1-image" class="sidebar-btn">HTML-код ЗОБРАЖЕННЯ</a>
+                <a href="#l1-list" class="sidebar-btn">HTML-код СПИСКІВ</a>
+                <a href="#l1-result" class="sidebar-btn">ВИСНОВКИ</a>
             </div>
 
             <div class="content">
-
-                <section id="topic">
+                <section id="l1-topic">
                     <h2>Тема, Мета, Місце розташування лаби №1</h2>
                     <p><strong>Тема:</strong> СТРУКТУРА HTML-ДОКУМЕНТА. ВИБІР ПРЕДМЕТНОЇ ГАЛУЗІ. РОБОТА З GIT ТА GITHUB.</p>
                     <p><strong>Мета:</strong> Отримати практичні навички роботи з системою контролю версій Git, хостингом GitHub, створити репозиторії, налаштувати GitHub Pages. Вивчити основні теги HTML для створення структури сторінки.</p>
@@ -239,27 +247,21 @@
                     </div>
                 </section>
 
-                <section id="description">
+                <section id="l1-description">
                     <h2>Опис предметного середовища</h2>
                     <p>Для виконання лабораторної роботи було обрано тему кулінарного веб-сервісу <strong>"RECEP.IO"</strong>. Це сайт, який надає користувачам доступ до бази рецептів (в даному випадку піци), дозволяє порівнювати умови користування сервісом та підписуватись на розсилку новин.</p>
                 </section>
 
-                <section id="structure">
+                <section id="l1-structure">
                     <h2>Структура документа</h2>
                     <p>Структура сторінки побудована на семантичних тегах HTML5. Використано теги header, main, footer, section для логічного поділу контенту. Стилі підключені через зовнішній файл CSS.</p>
-                    
-                    <h3>Скріншот головної сторінки:</h3>
                     <img src="img/site_screen.png" alt="Скріншот сайту" class="screenshot">
                 </section>
 
-                <section id="table">
+                <section id="l1-table">
                     <h2>HTML-код ТАБЛИЦІ</h2>
-                    <p>Для створення таблиці порівняння тарифів використано тег <code>&lt;table&gt;</code>. Рядки задані тегом <code>&lt;tr&gt;</code>, заголовки стовпців — <code>&lt;th&gt;</code>, дані — <code>&lt;td&gt;</code>. Таблиця має фіксовану ширину та стилізовані межі.</p>
-                    
-                    <h3>Вигляд таблиці:</h3>
+                    <p>Для створення таблиці порівняння тарифів використано тег <code>&lt;table&gt;</code>. Рядки задані тегом <code>&lt;tr&gt;</code>, заголовки стовпців — <code>&lt;th&gt;</code>, дані — <code>&lt;td&gt;</code>.</p>
                     <img src="img/table_screen.png" alt="Таблиця" class="screenshot">
-                    
-                    <h3>Фрагмент коду:</h3>
 <pre>
 &lt;table class="comparison-table"&gt;
     &lt;thead&gt;
@@ -275,24 +277,15 @@
             &lt;td&gt;Free&lt;/td&gt;
             &lt;td&gt;$10/mo&lt;/td&gt;
         &lt;/tr&gt;
-        &lt;tr&gt;
-            &lt;td&gt;Recipes&lt;/td&gt;
-            &lt;td&gt;10,000+&lt;/td&gt;
-            &lt;td&gt;500&lt;/td&gt;
-        &lt;/tr&gt;
     &lt;/tbody&gt;
 &lt;/table&gt;
 </pre>
                 </section>
 
-                <section id="form">
+                <section id="l1-form">
                     <h2>HTML-код ФОРМИ</h2>
-                    <p>Для реалізації підписки на новини використано тег <code>&lt;form&gt;</code>. Поле для введення пошти створено через <code>&lt;input type="email"&gt;</code>, кнопка відправки — через <code>&lt;button&gt;</code>. Форма розміщена у футері сайту.</p>
-                    
-                    <h3>Вигляд форми:</h3>
+                    <p>Для реалізації підписки на новини використано тег <code>&lt;form&gt;</code> у футері сайту.</p>
                     <img src="img/form_screen.png" alt="Форма" class="screenshot">
-                    
-                    <h3>Фрагмент коду:</h3>
 <pre>
 &lt;form class="subscribe-form" action="#"&gt;
     &lt;input type="email" placeholder="Your email address..." required&gt;
@@ -301,14 +294,10 @@
 </pre>
                 </section>
 
-                <section id="image">
+                <section id="l1-image">
                     <h2>HTML-код ЗОБРАЖЕННЯ</h2>
-                    <p>Зображення на сайті вставлені за допомогою одинарного тега <code>&lt;img&gt;</code>. Використано атрибути <code>src</code> для вказівки шляху до файлу та <code>alt</code> для опису зображення. </p>
-                    
-                    <h3>Вигляд зображення:</h3>
+                    <p>Зображення на сайті вставлені за допомогою одинарного тега <code>&lt;img&gt;</code>.</p>
                     <img src="img/img_screen.png" alt="Зображення" class="screenshot">
-                    
-                    <h3>Фрагмент коду:</h3>
 <pre>
 &lt;div class="hero-image"&gt;
     &lt;img src="img/hero-pizza.png" alt="Pizza Slice"&gt;
@@ -316,38 +305,131 @@
 </pre>
                 </section>
 
-                <section id="list">
+                <section id="l1-list">
                     <h2>HTML-код СПИСКІВ</h2>
-                    <p>Для переліку переваг сервісу використано ненумерований список <code>&lt;ul&gt;</code>. Кожен елемент списку позначений тегом <code>&lt;li&gt;</code>. Для стилізації маркерів використано вкладені теги <code>&lt;span&gt;</code>.</p>
-                    
-                    <h3>Вигляд списків:</h3>
+                    <p>Для переліку переваг сервісу використано ненумерований список <code>&lt;ul&gt;</code>.</p>
                     <img src="img/list_screen.png" alt="Списки" class="screenshot">
-                    
-                    <h3>Фрагмент коду:</h3>
 <pre>
 &lt;ul class="offer-list"&gt;
     &lt;li&gt;&lt;span&gt;1.&lt;/span&gt; Fastest recipe access&lt;/li&gt;
     &lt;li&gt;&lt;span&gt;2.&lt;/span&gt; Best chefs secrets&lt;/li&gt;
-    &lt;li&gt;&lt;span&gt;3.&lt;/span&gt; No charge at all&lt;/li&gt;
-    &lt;li&gt;&lt;span&gt;4.&lt;/span&gt; Biggest review base&lt;/li&gt;
 &lt;/ul&gt;
 </pre>
                 </section>
 
-                <section id="result">
+                <section id="l1-result">
                     <h2>Висновки</h2>
-                    <p>У цій лабораторній роботі я навчився створювати просту веб-сторінку з використанням HTML та CSS. Було виконано наступні завдання:</p>
-                    <ul>
-                        <li>Створено репозиторії на GitHub та налаштовано GitHub Pages.</li>
-                        <li>Розроблено структуру HTML-документа.</li>
-                        <li>Реалізовано таблиці, форми, списки та додано зображення.</li>
-                        <li>Оформлено звіт згідно з вимогами.</li>
-                    </ul>
+                    <p>У цій лабораторній роботі я навчився створювати просту веб-сторінку з використанням HTML та CSS. Створив репозиторії на GitHub, налаштував GitHub Pages, реалізував таблиці, форми, списки та додав зображення.</p>
                 </section>
-
             </div>
         </div>
+
+        <div id="lab-2" class="content-container lab-block">
+            <div class="sidebar">
+                <a href="#l2-topic" class="sidebar-btn">Тема, Мета ЛР №2</a>
+                <a href="#l2-tag" class="sidebar-btn">Селектори тегу</a>
+                <a href="#l2-class" class="sidebar-btn">Селектори класу</a>
+                <a href="#l2-id" class="sidebar-btn">Селектори ідентифікатора</a>
+                <a href="#l2-other" class="sidebar-btn">Інші селектори</a>
+                <a href="#l2-css" class="sidebar-btn">CSS: Шрифти, Текст, Фон</a>
+                <a href="#l2-resume" class="sidebar-btn">Резюме</a>
+                <a href="#l2-result" class="sidebar-btn">ВИСНОВКИ</a>
+            </div>
+
+            <div class="content">
+                <section id="l2-topic">
+                    <h2>Тема, Мета, Місце розташування лаби №2</h2>
+                    <p><strong>Тема:</strong> КАСКАДНІ ТАБЛИЦІ СТИЛІВ. СЕЛЕКТОРИ ТЕГУ, КЛАСУ, ІДЕНТИФІКАТОРА.</p>
+                    <p><strong>Мета:</strong> Придбати практичні навички роботи з селекторами, ідентифікаторами, списками, різноманітними властивостями кольору і фону, оформленням текстових елементів.</p>
+                    <div class="link-box">
+                        <p><strong>Посилання на роботи:</strong></p>
+                        <a href="https://github.com/markshustorovych/IO-33_appWEB-ShustorovychMark-FIOT-2025" target="_blank">🔗 Проект (CSS, Селектори)</a>
+                    </div>
+                </section>
+
+                <section id="l2-tag">
+                    <h2>Селектори тегу</h2>
+                    <p>Селектори тегів дозволяють стилізувати всі елементи певного типу на сторінці.</p>
+<pre>
+body {
+    font-family: 'Instrument Sans', sans-serif;
+    color: #333333FF;
+}
+header {
+    background-color: #E0E0E0FF;
+    padding: 15px 0;
+}
+</pre>
+                </section>
+
+                <section id="l2-class">
+                    <h2>Селектори класу</h2>
+                    <p>Селектори класу використовуються для стилізації групи елементів з атрибутом class. Позначаються крапкою.</p>
+<pre>
+.container {
+    width: 1100px;
+    margin: 0 auto;
+}
+.btn-yellow {
+    background-color: #F2C94CFF;
+    color: #FFFFFFFF;
+}
+</pre>
+                </section>
+
+                <section id="l2-id">
+                    <h2>Селектори ідентифікатора</h2>
+                    <p>Селектори ідентифікатора використовуються для стилізації унікального елемента з атрибутом id. Позначаються решіткою.</p>
+<pre>
+#main-hero {
+    padding: 80px 0;
+}
+</pre>
+                </section>
+
+                <section id="l2-other">
+                    <h2>Інші селектори</h2>
+                    <p>Використання універсального селектора, дочірніх та контекстних селекторів.</p>
+<pre>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.hero-inner h1 {
+    font-size: 42px;
+}
+</pre>
+                </section>
+
+                <section id="l2-result">
+                    <h2>Висновки</h2>
+                    <p>У ході виконання лабораторної роботи №2 я поглибив знання з CSS. Навчився застосовувати селектори тегів, класів та ідентифікаторів для вибіркової стилізації елементів. Опанував роботу з властивостями шрифтів, кольорів, фонів та меж.</p>
+                </section>
+            </div>
+        </div>
+
     </div>
+
+    <script>
+        function switchLab(labNumber) {
+            const labs = document.querySelectorAll('.lab-block');
+            labs.forEach(lab => lab.classList.remove('active-lab'));
+            
+            const buttons = document.querySelectorAll('.lab-btn');
+            buttons.forEach(btn => btn.classList.remove('active'));
+
+            const activeLab = document.getElementById('lab-' + labNumber);
+            if (activeLab) {
+                activeLab.classList.add('active-lab');
+            }
+            
+            const activeButton = document.getElementById('btn-' + labNumber);
+            if (activeButton) {
+                activeButton.classList.add('active');
+            }
+        }
+    </script>
 
 </body>
 </html>
